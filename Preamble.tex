@@ -223,6 +223,10 @@ pdfauthor={BRAHIMI Mohammed Zin El Abibine, BOUCHETA Yassine}
 \setmainlanguage{english}
 \setotherlanguages{arabic,french}
 
+% Fix (TeX Live 2026): bidi (loaded for Arabic) still calls this command,
+% but recent versions of array no longer define it, so every tabular fails.
+\providecommand\UseMathForPositioningText{}
+
 \addto\captionsenglish{\renewcommand{\tablename}{Table}}
 \addto\captionsenglish{\renewcommand{\figurename}{Figure}}
 
